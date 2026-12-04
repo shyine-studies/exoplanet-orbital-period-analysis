@@ -541,6 +541,47 @@ Overall, this project demonstrated how a large astronomical dataset can be colle
 
 ---
 
+## 12. How to publish on GitHub
+
+1. Go to [GitHub](https://github.com/) and sign in or create an account.
+2. Click the **+** icon in the top-right corner and choose **New repository**.
+3. Name it `exoplanet-orbital-period-analysis`.
+4. Add the description: `A beginner data analysis project exploring the relationship between exoplanet orbital period and planetary radius using NASA Exoplanet Archive data.`
+5. Choose **Public** (visible to others) or **Private** (restricted).
+6. Tick **Add a README file** only if you want GitHub to create one automatically; if it does, replace its contents with this README.
+7. Click **Create repository**.
+8. In the repository, select **Add file → Upload files**.
+9. Upload `Exoplanet_Orbital_Period_vs_Radius.ipynb` and this `README.md`.
+10. If you have run the notebook and want to include the outputs, upload the three CSV files it creates too. These files are generated from the live archive; include the retrieval date in your project notes.
+11. Scroll down and click **Commit changes**.
+
+You can return to the repository from any computer by signing in to GitHub. To continue working, download the notebook from the repository or open it in Colab.
+
+---
+
+## 13. Suggested repository structure
+
+```text
+exoplanet-orbital-period-analysis/
+│
+├── README.md
+├── Exoplanet_Orbital_Period_vs_Radius.ipynb
+│
+├── data/
+│   ├── cleaned_exoplanet_data.csv
+│   ├── exoplanet_period_group_summary.csv
+│   └── correlation_results.csv
+│
+└── images/
+    ├── orbital_period_histogram.png
+    ├── median_radius_by_period_group.png
+    └── orbital_period_vs_radius.png
+```
+
+The `data` and `images` folders in this project are already populated with the outputs of the documented run. If you re-run the notebook, replace them with your own outputs so the repository always matches your retrieval date. You can also create folders directly on GitHub using **Add file → Create new file**, entering a path such as `data/README.md`, and committing it, then upload your files into the matching folders.
+
+---
+
 ## 14. References and acknowledgement
 
 > **Archive note:** some older NASA Exoplanet Archive documentation pages (for the retired Confirmed Planets and Composite Parameters tables) now carry this notice: *"This table has been retired and is no longer being updated. Please use the Planetary Systems (PS) or Planetary System Composite Parameters (PSCompPars) Tables for the most current data, and refer to the documentation for data column definitions."* The current links are listed below.
